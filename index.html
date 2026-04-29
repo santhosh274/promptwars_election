@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CivicSim — AI-Powered Civic Education for Indian Voters</title>
+  <meta name="description" content="CivicSim helps Indian voters understand the election process step by step with an AI-powered civic education assistant." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🗳️</text></svg>">
+</head>
+<body>
+
+  <!-- Mobile Toggles -->
+  <button class="mobile-toggle" id="mobile-toggle" aria-label="Open navigation">☰</button>
+  <button class="mobile-ai-toggle" id="mobile-ai-toggle" aria-label="Open AI assistant">🤖</button>
+  <div class="overlay" id="overlay"></div>
+
+  <div class="app-shell" id="app-shell">
+
+    <!-- ═══ LEFT SIDEBAR ═══ -->
+    <aside class="sidebar" id="sidebar">
+      <div class="logo">
+        <div class="logo-icon">🗳️</div>
+        <div>
+          <div class="logo-text">CivicSim</div>
+          <div class="logo-tagline">Voter Education</div>
+        </div>
+      </div>
+
+      <nav class="step-nav" id="step-nav" aria-label="Step navigation">
+        <!-- Rendered by JS -->
+      </nav>
+
+      <div class="progress-section">
+        <div class="progress-label">
+          <span>Progress</span>
+          <span id="progress-percent">0%</span>
+        </div>
+        <div class="progress-bar-track">
+          <div class="progress-bar-fill" id="progress-fill"></div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ═══ CENTER PANEL ═══ -->
+    <main class="center-panel" id="center-panel">
+      <!-- Rendered by JS -->
+    </main>
+
+    <!-- ═══ RIGHT AI PANEL ═══ -->
+    <section class="ai-panel" id="ai-panel">
+      <div class="ai-header">
+        <div class="ai-avatar">🤖</div>
+        <div class="ai-header-info">
+          <h3>CivicSim Guide</h3>
+          <div class="ai-header-status">
+            <div class="pulse-dot"></div>
+            <span>Online — Ready to help</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="ai-messages" id="ai-messages">
+        <div class="ai-message welcome">
+          <div class="ai-message-label">CivicSim Guide</div>
+          Welcome! I'm your civic education assistant. Navigate through the 7 steps of the Indian election process, and ask me anything along the way. Tap a quick question below or click "Ask the Guide" to get started.
+        </div>
+      </div>
+
+      <div class="ai-quick-asks" id="ai-quick-asks">
+        <div class="ai-quick-asks-label">Quick Questions</div>
+        <!-- Rendered by JS -->
+      </div>
+    </section>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
